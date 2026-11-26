@@ -475,7 +475,6 @@ sudo ps aux | grep tunnel
 ---
 
 <div align="center">
-
-*責任を持って使用してください*
-
+  <sub><i>責任を持って使用してください</i></sub><br>
+  <sub>© 2026 <a href="https://github.com/JP-WHack">JP-WHack</a></sub>
 </div>
