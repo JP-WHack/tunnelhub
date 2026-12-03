@@ -1,6 +1,6 @@
 # TunnelHub
 
-> ローカルの開発サーバーを、SSH 一本で世界に公開する。
+> ローカルの開発サーバーを、SSH 一本で外部公開するリバーストンネル。
 
 `Debian`&nbsp;&nbsp;`OpenSSH`&nbsp;&nbsp;`MIT`
 
